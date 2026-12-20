@@ -13,15 +13,28 @@ export const skills = [
 
 export const projects = [
   {
-    id: 'amahri-parfums', enabled: true,
-    title: { FR: 'Amahri Parfums — Site e-commerce', EN: 'Amahri Parfums — E-commerce website' },
-    description: {
-      FR: 'Conception et développement d’un site e-commerce de parfums avec React et Vite : catalogue, recherche de fragrances, favoris, panier et commande via WhatsApp. Site déployé sur Netlify.',
-      EN: 'Design and development of a perfume e-commerce website with React and Vite: product catalogue, fragrance search, favourites, shopping cart and ordering via WhatsApp. Deployed on Netlify.'
+    id: 'amahri-parfums',
+    enabled: true,
+    title: {
+      FR: 'Amahri Parfums V4 — E-commerce Full Stack',
+      EN: 'Amahri Parfums V4 — Full Stack E-commerce'
     },
-    stack: ['React', 'Vite', 'JavaScript', 'HTML5', 'CSS3', 'Netlify'],
+    description: {
+      FR: 'Application e-commerce de parfums développée avec React et Laravel 12, intégrant un catalogue dynamique, un panier, un système de commandes, la gestion des stocks et un tableau de bord administrateur sécurisé. API REST et base de données MySQL. Déployée sur Netlify et Railway.',
+      EN: 'Full Stack perfume e-commerce application built with React and Laravel 12, featuring a dynamic catalogue, shopping cart, order management, inventory management and a secure admin dashboard. REST API and MySQL database. Deployed on Netlify and Railway.'
+    },
+    stack: [
+      'React',
+      'Vite',
+      'PHP',
+      'Laravel 12',
+      'MySQL',
+      'REST API',
+      'Netlify',
+      'Railway'
+    ],
     image: 'amahri-parfums.webp',
-    github: 'https://github.com/Ayoub-Amahri/amahri-parfums',
+    github: null,
     demo: 'https://amahri-parfums.netlify.app/'
   }
 ]
