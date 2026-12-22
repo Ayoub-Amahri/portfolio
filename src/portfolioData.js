@@ -34,7 +34,7 @@ export const projects = [
       'Railway'
     ],
     image: 'amahri-parfums.webp',
-    github: null,
+    github: 'https://github.com/Ayoub-Amahri/amahri-parfums-v4',
     demo: 'https://amahri-parfums.netlify.app/'
   }
 ]
